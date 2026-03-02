@@ -1,0 +1,53 @@
+# Frontend
+node_modules/
+
+# Backend
+server/bin/
+server/vendor/
+server/coverage/
+*.db
+*.sqlite
+*.sqlite3
+server/data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+out/
+server/main
+
+# Test artifacts
+test-results/
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Tauri
+src-tauri/target/
+src-tauri/binaries/
+src-tauri/gen/
+
+# Third Party Projects
+third-party-projects/

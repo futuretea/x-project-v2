@@ -1,0 +1,32 @@
+run:
+  timeout: 5m
+
+linters:
+  enable:
+    - errcheck
+    - govet
+    - ineffassign
+    - revive
+    - staticcheck
+    - unused
+    - whitespace
+
+linters-settings:
+  goimports:
+    local-prefixes: github.com/futuretea/x-project-v2/server
+
+issues:
+  exclude-rules:
+    - path: _test\.go
+      linters:
+        - errcheck
+    # Ginkgo/Gomega dot imports are standard for BDD tests
+    - path: test/e2e/.*
+      linters:
+        - revive
+      text: "dot-imports"
+
+formatters:
+  enable:
+    - gofmt
+    - goimports

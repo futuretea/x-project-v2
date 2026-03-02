@@ -1,0 +1,10 @@
+apiVersion: v2
+name: xproject-v2
+description: A Helm chart for x-project-v2
+
+# A chart can be either an 'application' or a 'library' chart.
+type: application
+
+version: 0.1.0
+
+appVersion: "1.0.0"

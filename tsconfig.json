@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"lib": ["dom", "dom.iterable", "esnext"],
+		"types": ["vite/client"],
+		"target": "ES2020",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"noEmit": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+		"jsx": "react-jsx",
+		"paths": {
+			"@/*": ["./*"]
+		}
+	},
+	"include": ["src", "lib", "components"],
+	"exclude": ["node_modules", "dist"]
+}
